@@ -1,4 +1,2 @@
-The players movement capabilities explained:
--
--
--
+# The players movement capabilities explained:
+...
