@@ -1,2 +1,2 @@
-Explaining what the player got and can do ingame:
+# Explaining what the player got and can do ingame:
 ...
