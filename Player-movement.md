@@ -13,6 +13,6 @@ up and down:
   -> calculated by: "gravityScale"
 
 shoot:
--> aim: "mousePos"
--> shoot: "LMB"
+* aim: "mousePos"
+* shoot: "LMB"
 
