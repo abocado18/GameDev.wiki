@@ -1,10 +1,10 @@
 # The players movement capabilities explained:
 
-##sideway movement:
-###-> right: "D"
+## sideway movement:
+### -> right: "D"
   -> speed calculated by: "runSpeed"
-##-> left: "A"
-###  -> speed calculated by: "runSpeed"
+## -> left: "A"
+###   -> speed calculated by: "runSpeed"
 
 ## up and down:
 ### -> up (jump): "Space"
