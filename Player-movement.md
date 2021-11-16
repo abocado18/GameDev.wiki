@@ -1,15 +1,15 @@
 # The players movement capabilities explained:
 
 sideway movement:
--> right: "D"
+* right: "D"
   -> speed calculated by: "runSpeed"
--> left: "A"
+* left: "A"
   -> speed calculated by: "runSpeed"
 
 up and down:
--> up (jump): "Space"
+* up (jump): "Space"
   -> calculated by: "jumpForce" and "gravityScale"
--> down (drop): gravity (defined in player script)
+* down (drop): gravity (defined in player script)
   -> calculated by: "gravityScale"
 
 shoot:
