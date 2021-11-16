@@ -1,4 +1,4 @@
-# The players movement capabilities explained:
+**The players movement capabilities explained:**
 
 sideway movement:
 * right: "D"
