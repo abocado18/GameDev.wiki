@@ -14,9 +14,11 @@ dem Ziel einen höheren Punktestand zu erzielen.
 - Statisch
 - more to come
 
-# Die Fallen:
+## Die Fallen:
 - Stachelfallen
 - Schluchten
+
+Genauere Beschreibung und Spielmotivation:
 
 Gegner und Fallen, sowie der Sturz in die Schlucht setzen bei Berührung den Spieler zurück an den Anfang des Levels.
 Die Level sollen kurz gehalten werden um Frustration durch neu spielen zu langer Levels zu vermeiden.
