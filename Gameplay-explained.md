@@ -4,12 +4,12 @@ In dem Spiel ******* geht es darum, herausfordernde Level zu meistern und diese 
 wiederholtes Spielen, zu optimieren, um diese Level dann schneller und effizienter zu schaffen, mit
 dem Ziel einen höheren Punktestand zu erzielen.
 
-# Der Punktestand wird bestimmt durch:
+## Der Punktestand wird bestimmt durch:
 - Den Lebenspunktestand
 - Die benötigte Zeit
 - Den getroffenen Gegnern
 
-# Die Gegner:
+## Die Gegner:
 - Fliegend
 - Statisch
 - more to come
@@ -18,7 +18,8 @@ dem Ziel einen höheren Punktestand zu erzielen.
 - Stachelfallen
 - Schluchten
 
-Genauere Beschreibung und Spielmotivation:
+
+## Genauere Beschreibung und Spielmotivation:
 
 Gegner und Fallen, sowie der Sturz in die Schlucht setzen bei Berührung den Spieler zurück an den Anfang des Levels.
 Die Level sollen kurz gehalten werden um Frustration durch neu spielen zu langer Levels zu vermeiden.
